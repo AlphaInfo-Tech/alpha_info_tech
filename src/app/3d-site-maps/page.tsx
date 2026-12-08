@@ -65,6 +65,9 @@ export default function SiteMapsPage() {
                 <Button href="/contact" variant="secondary">
                   Book a Free Call
                 </Button>
+                <Button href="/pay" variant="secondary">
+                  Pay Online
+                </Button>
               </div>
             </div>
             <div className="relative mx-auto w-full max-w-[300px]">
@@ -379,6 +382,9 @@ export default function SiteMapsPage() {
             <Button href={siteMaps.demoUrl}>Try the Live Demo</Button>
             <Button href="/contact" variant="secondary">
               Book a Free Strategy Call
+            </Button>
+            <Button href="/pay" variant="secondary">
+              Pay Online
             </Button>
           </div>
           <a
