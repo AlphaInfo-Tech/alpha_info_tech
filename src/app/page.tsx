@@ -3,6 +3,7 @@ import AboutSection from "@/components/home/AboutSection";
 import Services from "@/components/home/Services";
 import ModelTeaser from "@/components/home/ModelTeaser";
 import Voice2FillTeaser from "@/components/home/Voice2FillTeaser";
+import SiteMapsTeaser from "@/components/home/SiteMapsTeaser";
 import CtaBanner from "@/components/home/CtaBanner";
 
 export default function Home() {
@@ -13,6 +14,7 @@ export default function Home() {
       <Services />
       <ModelTeaser />
       <Voice2FillTeaser />
+      <SiteMapsTeaser />
       <CtaBanner />
     </>
   );

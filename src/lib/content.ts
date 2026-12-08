@@ -277,6 +277,7 @@ export const navLinks = [
   { href: "/our-model", label: "Our Model" },
   { href: "/social-media-solutions", label: "Social Media Solutions" },
   { href: "/voice2fill", label: "Voice2Fill" },
+  { href: "/3d-site-maps", label: "3D Site Maps" },
   { href: "/founder-message", label: "Vision" },
   { href: "/contact", label: "Contact" },
 ];
@@ -810,5 +811,199 @@ export const requestAccess = {
     "Chrome on the computer with the form",
     "A phone with a browser and a microphone (no app to install)",
     "An internet connection on both",
+  ],
+};
+
+export const siteMaps = {
+  eyebrow: "New · For layout promoters and real estate developers",
+  title: "Your layout, live in 3D. On every buyer's phone.",
+  intro:
+    "A flat DTCP map doesn't sell plots. A buyer who can see the road, the park, the facing and which plots are still free does. We turn your layout into a 3D site map that you share with one link.",
+  demoUrl: "https://layout-swart-phi.vercel.app/",
+  intakeUrl: "https://layout-swart-phi.vercel.app/client-intake/",
+  templateUrl: "https://layout-swart-phi.vercel.app/client-intake/plot-details-template.xlsx",
+  // Working days from complete details to go-live. Leave null to hide the line.
+  turnaroundDays: null as string | null,
+
+  problems: [
+    {
+      title: "Buyers can't read layout drawings.",
+      description: "Plot numbers, setbacks and road widths mean little on a scanned map.",
+    },
+    {
+      title: "“Is plot 24 still available?”",
+      description: "Your team answers the same question on WhatsApp all day.",
+    },
+    {
+      title: "Site visits are expensive.",
+      description:
+        "Many buyers live in another city or abroad and can't visit before deciding.",
+    },
+    {
+      title: "Brochures go out of date.",
+      description: "The day a plot is sold, every printed copy is wrong.",
+    },
+  ],
+
+  features: [
+    {
+      key: "3d",
+      title: "3D view of the full layout",
+      description:
+        "Rotate and zoom, then see roads, parks, entrance and common areas the way they really sit.",
+    },
+    {
+      key: "status",
+      title: "Plot status by colour",
+      description:
+        "Available, booked and sold plots are clearly marked. Buyers stop asking for sold plots.",
+    },
+    {
+      key: "details",
+      title: "Plot details on tap",
+      description:
+        "Tap any plot to see its number, dimensions, area in sq.ft and cents, and facing.",
+    },
+    {
+      key: "compass",
+      title: "Compass and facing",
+      description:
+        "A north arrow is always on screen, which matters for buyers who follow Vastu.",
+    },
+    {
+      key: "search",
+      title: "Search and filter",
+      description:
+        "Find a plot by number, or show only east-facing or only available plots.",
+    },
+    {
+      key: "street",
+      title: "Street View",
+      description: "See the real surroundings and the approach road.",
+    },
+    {
+      key: "whatsapp",
+      title: "Enquire on WhatsApp",
+      description: "One tap sends you a message with the plot number already in it.",
+    },
+    {
+      key: "share",
+      title: "Share this plot",
+      description:
+        "Buyers send a single plot to family for a second opinion. Every share brings a new visitor.",
+    },
+  ],
+
+  promoterBenefits: [
+    {
+      title: "Update status in minutes.",
+      description: "Mark a plot sold and the map changes for everyone at the same time.",
+    },
+    {
+      title: "Leads come to your WhatsApp.",
+      description: "You don't need a new CRM or a new app to learn.",
+    },
+    {
+      title: "Use it everywhere.",
+      description:
+        "Put the link in WhatsApp broadcasts, Instagram and Facebook ads, Google Business, QR codes on hoardings and brochures, and site-office screens.",
+    },
+    {
+      title: "Look bigger than your competition.",
+      description: "Most layouts in town are still sold from a photocopied map.",
+    },
+    {
+      title: "Your brand, your project.",
+      description:
+        "Your logo, your project name and your contact numbers appear on the map.",
+    },
+  ],
+
+  steps: [
+    {
+      title: "Share your details.",
+      description:
+        "Fill our online client form. Upload your DTCP or approved layout, plot list (we give you an Excel template), site photos and location.",
+    },
+    {
+      title: "We build it.",
+      description:
+        "Our team models your layout in 3D with every plot, road and amenity in its place.",
+    },
+    {
+      title: "You review.",
+      description: "We send you a preview link. Tell us what to change and we fix it.",
+    },
+    {
+      title: "Go live.",
+      description: "You get your final link and QR code, ready to share with buyers.",
+    },
+  ],
+
+  checklist: [
+    "Approved layout map (DTCP / CMDA / panchayat), as PDF, image or CAD",
+    "Plot list with plot number, dimensions, facing and status",
+    "Site location pin and the four corner points",
+    "Photos or drone shots of the site and entrance",
+    "Your logo, contact number and WhatsApp number",
+    "Amenities and nearby landmarks (school, hospital, highway, and so on)",
+  ],
+
+  audiences: [
+    { title: "Layout promoters", description: "selling DTCP-approved plots" },
+    { title: "Real estate developers", description: "with villa or gated plot projects" },
+    {
+      title: "Real estate agents and channel partners",
+      description: "marketing several layouts",
+    },
+    { title: "Landowners", description: "dividing and selling their own land" },
+  ],
+
+  // Fill in plots and price for every plan to show the plan table.
+  // While any price is null, the page shows "we'll quote in 24 hours" instead.
+  pricing: {
+    plans: [
+      { name: "Starter", plots: null as string | null, price: null as string | null },
+      { name: "Standard", plots: null as string | null, price: null as string | null },
+      { name: "Premium", plots: null as string | null, price: null as string | null },
+    ],
+    // Which plans include each feature: [Starter, Standard, Premium].
+    features: [
+      { label: "3D site map + plot status", included: [true, true, true] },
+      { label: "WhatsApp enquiry and share", included: [true, true, true] },
+      { label: "Street View and nearby places", included: [false, true, true] },
+      { label: "Custom branding and domain", included: [false, false, true] },
+    ],
+    updatesIncluded: null as string | null, // e.g. "6 months"
+    hostingNote: null as string | null, // e.g. "Hosting and status updates after the included period: ₹500 / month."
+    quoteNote:
+      "Every layout is different. Tell us your plot count and we'll quote in 24 hours.",
+  },
+
+  faqs: [
+    {
+      q: "Do my buyers need to install an app?",
+      a: "No. It's a web link. It opens on any phone, tablet or computer.",
+    },
+    {
+      q: "Can I change plot status myself?",
+      a: "Yes. Tell us how you want to update it and we'll set it up. You can also send us the plot numbers on WhatsApp and we'll update them for you.",
+    },
+    {
+      q: "Is the map accurate?",
+      a: "We build it from your approved layout drawing, using your plot dimensions. It is a sales and visualisation tool, not a legal survey document.",
+    },
+    {
+      q: "Can I use it for more than one project?",
+      a: "Yes. Each layout gets its own link. You can list all your projects on one page.",
+    },
+    {
+      q: "My layout isn't approved yet. Can you still build it?",
+      a: "Yes, we can build it from your proposed layout. We update it when the approved version comes.",
+    },
+    {
+      q: "Which languages are supported?",
+      a: "English by default.",
+    },
   ],
 };

@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/voice2fill/privacy",
     "/voice2fill/terms",
     "/voice2fill/support",
+    "/3d-site-maps",
     "/request-access",
     "/founder-message",
     "/contact",
