@@ -39,6 +39,14 @@ export default function Footer() {
               ))}
               <li>
                 <Link
+                  href="/pay"
+                  className="text-sm text-slate-400 transition-colors hover:text-white"
+                >
+                  Pay Online
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/privacy-policy"
                   className="text-sm text-slate-400 transition-colors hover:text-white"
                 >

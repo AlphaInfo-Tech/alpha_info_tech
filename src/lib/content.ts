@@ -9,6 +9,8 @@ export const company = {
   whatsapp: "+91 99943 12900",
   address: "Erode, Tamil Nadu, India",
   responseTime: "We get back to you within 24 hours.",
+  // Razorpay Payment Page for general payments (any service or invoice).
+  paymentLink: "https://rzp.io/rzp/alphainfotech",
 };
 
 export const stats = [
