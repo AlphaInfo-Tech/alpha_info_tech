@@ -244,6 +244,9 @@ export default function SiteMapsPage() {
               <p className="mt-6 rounded-lg bg-surface p-4 text-sm leading-relaxed text-ink-muted">
                 Don&apos;t have everything? Send what you have and we&apos;ll help with the rest.
               </p>
+              <div className="mt-6">
+                <Button href={siteMaps.intakeUrl}>Upload Your Layout Details</Button>
+              </div>
             </div>
             <div>
               <SectionHeading eyebrow="Built for" title="Who it's for" />
